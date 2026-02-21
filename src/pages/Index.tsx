@@ -1,12 +1,33 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
+import Hero from "@/components/sections/Hero";
+import AIStudio from "@/components/sections/AIStudio";
+import ServicesGrid from "@/components/sections/ServicesGrid";
+import TechEcosystem from "@/components/sections/TechEcosystem";
+import ArchitectureFlow from "@/components/sections/ArchitectureFlow";
+import DevProcess from "@/components/sections/DevProcess";
+import Differentiators from "@/components/sections/Differentiators";
+import Solutions from "@/components/sections/Solutions";
+import FounderVision from "@/components/sections/FounderVision";
+import Insights from "@/components/sections/Insights";
+import ContactSection from "@/components/sections/ContactSection";
 
 const Index = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
+    <div className="min-h-screen bg-background">
+      <Navbar />
+      <Hero />
+      <AIStudio />
+      <ServicesGrid />
+      <TechEcosystem />
+      <ArchitectureFlow />
+      <DevProcess />
+      <Differentiators />
+      <Solutions />
+      <FounderVision />
+      <Insights />
+      <ContactSection />
+      <Footer />
     </div>
   );
 };
