@@ -32,7 +32,7 @@ const ContactSection = () => {
             />
             <div className="space-y-6 mt-8">
               {[
-                { label: "Email", value: "engineering@100codetech.com" },
+                { label: "Email", value: "support@100codetech.com" },
                 { label: "Location", value: "India · Remote-First" },
                 { label: "Response Time", value: "Within 24 hours" },
               ].map((info) => (
